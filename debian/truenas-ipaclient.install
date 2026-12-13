@@ -1,3 +1,7 @@
+# AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:License=GPL-3.0-or-later
+# AI-NOTICE:Project=truenas-freeipa
+# AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-freeipa
 etc/default/certmonger
 usr/bin/ipa
 usr/lib/ipa/acme/certbot-dns-ipa
@@ -25,8 +29,8 @@ usr/share/locale
 # freeipa-client-epn
 etc/ipa/epn.conf
 etc/ipa/epn/expire_msg.template
-lib/systemd/system/ipa-epn.service
-lib/systemd/system/ipa-epn.timer
+usr/lib/systemd/system/ipa-epn.service
+usr/lib/systemd/system/ipa-epn.timer
 usr/sbin/ipa-epn
 usr/share/man/man1/ipa-epn.1
 usr/share/man/man5/epn.conf.5

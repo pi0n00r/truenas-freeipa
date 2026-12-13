@@ -1,3 +1,7 @@
+# AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:License=GPL-3.0-or-later
+# AI-NOTICE:Project=truenas-freeipa
+# AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-freeipa
 Source: freeipa
 Section: net
 Priority: optional
@@ -42,6 +46,7 @@ Build-Depends:
  python3-usb (>= 1.0.0~b2),
  python3-yubico,
  systemd,
+ systemd-dev,
  uuid-dev,
  truenas-samba,
  truenas-sssd
